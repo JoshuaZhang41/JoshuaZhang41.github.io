@@ -149,9 +149,20 @@ body {
 }
 
 .sidebar .profile-links li {
-  display: grid;
-  grid-template-columns: 1.35em minmax(0, 1fr);
   font-size: 0.85rem;
+}
+
+.profile-contact {
+  display: grid;
+  grid-template-columns: 1.2em minmax(0, 1fr);
+  column-gap: 0.35em;
+}
+
+.profile-links .profile-icon {
+  width: 1.2em;
+  height: 1.2em;
+  object-fit: contain;
+  margin-top: 0.15em;
 }
 
 .profile-links a {
