@@ -92,6 +92,16 @@ body {
   overflow-wrap: anywhere;
 }
 
+@counter-style publication-number {
+  system: extends decimal;
+  prefix: "[";
+  suffix: "]. ";
+}
+
+.publication-list {
+  list-style-type: publication-number;
+}
+
 .profile-avatar {
   width: 135px;
   max-width: 100%;
